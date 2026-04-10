@@ -1,11 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta refresh sebagai fallback -->
     <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbxQGl7PYpWmwN7hI8JAHkH9N_FVX-53wahqnjUX_3k4mGfuYIQjzmcPc-K7vuTvwRuWvQ/exec">
-    <title>FinanceKita - Redirecting...</title>
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://script.google.com/macros/s/AKfycbxQGl7PYpWmwN7hI8JAHkH9N_FVX-53wahqnjUX_3k4mGfuYIQjzmcPc-K7vuTvwRuWvQ/exec">
+    
+    <title>FinanceKita PRO - Redirecting...</title>
+    
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .manual-link {
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .manual-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
 </head>
 <body>
-    <p>Redirecting to FinanceKita Dashboard...</p>
-    <script>window.location.href = 'https://script.google.com/macros/s/AKfycbxQGl7PYpWmwN7hI8JAHkH9N_FVX-53wahqnjUX_3k4mGfuYIQjzmcPc-K7vuTvwRuWvQ/exec';</script>
+    <div class="container">
+        <h1>💸 FinanceKita PRO</h1>
+        <div class="spinner"></div>
+        <p>Mengalihkan ke Dashboard...</p>
+        <p style="font-size: 0.9rem; opacity: 0.9; margin-top: 20px;">
+            Jika tidak otomatis redirect dalam 5 detik,<br>
+            klik tombol di bawah:
+        </p>
+        <a href="https://script.google.com/macros/s/AKfycbxQGl7PYpWmwN7hI8JAHkH9N_FVX-53wahqnjUX_3k4mGfuYIQjzmcPc-K7vuTvwRuWvQ/exec" 
+           class="manual-link">
+            🚀 Buka Dashboard
+        </a>
+    </div>
+
+    <!-- Multiple redirect methods -->
+    <script>
+        const GAS_URL = 'https://script.google.com/macros/s/AKfycbxQGl7PYpWmwN7hI8JAHkH9N_FVX-53wahqnjUX_3k4mGfuYIQjzmcPc-K7vuTvwRuWvQ/exec';
+        
+        // Method 1: Immediate redirect
+        window.location.replace(GAS_URL);
+        
+        // Method 2: Fallback dengan setTimeout
+        setTimeout(function() {
+            window.location.href = GAS_URL;
+        }, 100);
+        
+        // Method 3: Untuk browser yang block redirect
+        window.onload = function() {
+            document.querySelector('.manual-link').focus();
+        };
+    </script>
 </body>
 </html>
